@@ -14,7 +14,7 @@ services:
       DATABASE_HOST: postgres
 
   postgres:
-    image: docker.io/postgres:18-alpine
+    image: docker.io/postgres:19-alpine
     restart: unless-stopped
     ports:
       - 5432:5432
